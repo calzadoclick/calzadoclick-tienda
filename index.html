@@ -261,12 +261,11 @@
       gap: 12px;
     }
 
+    /* Todas las marcas visibles en móvil y PC sin ocultar ninguna */
     .filters-wrap {
       display: flex;
-      flex-wrap: nowrap;
-      overflow-x: auto;
+      flex-wrap: wrap;
       gap: 8px;
-      padding-bottom: 4px;
       max-width: 100%;
     }
 
@@ -361,7 +360,6 @@
     .card-price { font-size: 1.15rem; font-weight: 800; }
     .card-perk { font-size: 0.78rem; color: var(--muted); }
 
-    /* Selector de colores (swatches) */
     .variants-row {
       display: flex;
       align-items: center;
@@ -593,6 +591,7 @@
     @media (max-width: 700px) {
       .detail-modal { grid-template-columns: 1fr; }
       .hero-pro h2 { font-size: 1.65rem; }
+      .filter-btn { padding: 6px 11px; font-size: 0.78rem; }
     }
 
     @media (max-width: 520px) {
@@ -704,6 +703,9 @@
         <button type="button" class="filter-btn" onclick="setBrandFilter('Nike', this)">Nike</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Jordan', this)">Jordan</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Adidas', this)">Adidas</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('New Balance', this)">New Balance</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Lacoste', this)">Lacoste</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Dolce & Gabbana', this)">Dolce &amp; Gabbana</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Puma', this)">Puma</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Reebok', this)">Reebok</button>
       </div>
@@ -760,6 +762,10 @@
           <li><a href="#catalogo-section" onclick="jumpToBrand('PROMOCIONES')">Promociones</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Nike')">Nike</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Jordan')">Jordan</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Adidas')">Adidas</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('New Balance')">New Balance</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Lacoste')">Lacoste</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Dolce & Gabbana')">Dolce &amp; Gabbana</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Reebok')">Reebok</a></li>
         </ul>
       </div>
@@ -826,6 +832,8 @@
 
   <script>
     const WHATSAPP_NUMBER = "573206466252";
+    const SIZES_36_44 = ["36", "37", "38", "39", "40", "41", "42", "43", "44"];
+    const SIZES_40_44 = ["40", "41", "42", "43", "44"];
 
     const PRODUCTS = [
       {
@@ -835,7 +843,7 @@
         promo: false,
         name: "Jordan Retro 4",
         price: 159900,
-        sizes: ["36", "37", "38", "39", "40", "41", "42", "43", "44"],
+        sizes: SIZES_36_44,
         variants: [
           {
             label: "Negro",
@@ -850,12 +858,104 @@
             images: ["jordanretro4negroblanco36al44.jpeg"]
           }
         ],
-        description: "Diseño icónico Retro 4 con selector de color en la misma tarjeta para ahorrar espacio.",
+        description: "Diseño icónico Retro 4 con selector de color en la misma tarjeta.",
         specs: "Estructura firme, paneles laterales y suela de alta tracción.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
         id: 2,
+        brand: "New Balance",
+        category: "deportivo",
+        promo: false,
+        name: "New Balance 9060",
+        price: 159900,
+        sizes: SIZES_36_44,
+        variants: [
+          {
+            label: "Café Taupe",
+            swatch: "#7c6556",
+            image: "newbalance9060cafetaupe36al44.jpeg",
+            images: ["newbalance9060cafetaupe36al44.jpeg"]
+          },
+          {
+            label: "Crema Gris",
+            swatch: "linear-gradient(90deg, #dfd7cb 50%, #9ca3af 50%)",
+            image: "newbalance9060cremagris36al44.jpeg",
+            images: ["newbalance9060cremagris36al44.jpeg"]
+          },
+          {
+            label: "Gris Blanco",
+            swatch: "linear-gradient(90deg, #6b7280 50%, #f3f4f6 50%)",
+            image: "newbalance9060grisblanco36al44.jpeg",
+            images: ["newbalance9060grisblanco36al44.jpeg"]
+          },
+          {
+            label: "Negro Gris",
+            swatch: "linear-gradient(90deg, #111827 50%, #6b7280 50%)",
+            image: "newbalance9060negrogris36al44.jpeg",
+            images: ["newbalance9060negrogris36al44.jpeg"]
+          }
+        ],
+        description: "Silueta 9060 con amortiguación envolvente y varios tonos disponibles.",
+        specs: "Entresuela acolchada, malla respirable y suela con agarre.",
+        materials: "Textil, gamuza sintética y suela de goma."
+      },
+      {
+        id: 3,
+        brand: "Lacoste",
+        category: "urbano",
+        promo: false,
+        name: "Lacoste Elite Active",
+        price: 159900,
+        sizes: SIZES_40_44,
+        variants: [
+          {
+            label: "Negro",
+            swatch: "#0d0d10",
+            image: "lacosteeliteactivenegro40al44.jpeg",
+            images: ["lacosteeliteactivenegro40al44.jpeg"]
+          },
+          {
+            label: "Blanco",
+            swatch: "#f5f5f7",
+            image: "lacosteeliteactiveblanco40al44.jpeg",
+            images: ["lacosteeliteactiveblanco40al44.jpeg"]
+          }
+        ],
+        description: "Modelo urbano elegante con comodidad para uso diario.",
+        specs: "Corte bajo, plantilla suave y suela resistente.",
+        materials: "Capellada sintética y textil, forro interno cómodo."
+      },
+      {
+        id: 4,
+        brand: "Dolce & Gabbana",
+        category: "clasico",
+        promo: false,
+        name: "Dolce & Gabbana Blanco",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "dolce&gabbanablanco36al44.jpeg",
+        images: ["dolce&gabbanablanco36al44.jpeg"],
+        description: "Diseño limpio en tono blanco con presencia refinada para outfits casuales.",
+        specs: "Confección firme, costuras limpias y suela cómoda.",
+        materials: "Capellada sintética, forro interno y suela de caucho."
+      },
+      {
+        id: 5,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
+        name: "Adidas Superstar",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "adidassuperstar36al44.jpeg",
+        images: ["adidassuperstar36al44.jpeg"],
+        description: "Clásico urbano atemporal con puntera icónica y uso diario.",
+        specs: "Corte bajo, plantilla acolchada y suela de goma.",
+        materials: "Cuero sintético, forro textil y suela de caucho."
+      },
+      {
+        id: 6,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -864,30 +964,30 @@
         sizes: ["36", "37", "38", "39"],
         image: "nikedunklowceleste36al39.jpeg",
         images: ["nikedunklowceleste36al39.jpeg"],
-        description: "Zapatilla urbana de corte bajo en tono celeste y blanco, ideal para uso diario y combinaciones casuales.",
-        specs: "Confección de corte bajo, costuras reforzadas, plantilla acolchada y suela de tracción firme.",
+        description: "Zapatilla urbana de corte bajo en tono celeste y blanco, ideal para uso diario.",
+        specs: "Confección de corte bajo, costuras reforzadas y plantilla acolchada.",
         materials: "Capellada en cuero sintético, forro interno textil y suela de caucho."
       },
       {
-        id: 3,
+        id: 7,
         brand: "Nike",
         category: "deportivo",
         promo: false,
         name: "Nike Skeleton",
         price: 159900,
-        sizes: ["40", "41", "42", "43", "44"],
+        sizes: SIZES_40_44,
         image: "1nikeskeleton40al44.jpeg",
         images: [
           "1nikeskeleton40al44.jpeg",
           "2nikeskeleton40al44.jpeg",
           "3nikeskeleton40al44.jpeg"
         ],
-        description: "Zapatilla urbana en tono negro con detalle lateral estilo esqueleto, ideal para uso diario.",
+        description: "Zapatilla urbana en tono negro con detalle lateral estilo esqueleto.",
         specs: "Confección de corte bajo, plantilla cómoda y suela con tracción firme.",
         materials: "Capellada sintética y textil, forro interno suave y suela resistente."
       },
       {
-        id: 4,
+        id: 8,
         brand: "Jordan",
         category: "clasico",
         promo: false,
@@ -901,7 +1001,7 @@
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
-        id: 5,
+        id: 9,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -915,13 +1015,13 @@
         materials: "Capellada sintética y textil, suela de caucho."
       },
       {
-        id: 6,
+        id: 10,
         brand: "Nike",
         category: "deportivo",
         promo: false,
         name: "Nike P-6000",
         price: 159900,
-        sizes: ["36", "37", "38", "39", "40", "41", "42", "43", "44"],
+        sizes: SIZES_36_44,
         image: "nikep600036al44.jpeg",
         images: ["nikep600036al44.jpeg"],
         description: "Estética running de los 2000 con malla transpirable y gran comodidad.",
@@ -929,13 +1029,13 @@
         materials: "Malla textil, refuerzos sintéticos y suela de goma."
       },
       {
-        id: 7,
+        id: 11,
         brand: "Nike",
         category: "urbano",
         promo: false,
         name: "Nike Reverse Low",
         price: 159900,
-        sizes: ["36", "37", "38", "39", "40", "41", "42", "43", "44"],
+        sizes: SIZES_36_44,
         image: "nikereverselow36al44.jpeg",
         images: ["nikereverselow36al44.jpeg"],
         description: "Zapatilla urbana versátil de corte bajo pensada para uso cotidiano.",
@@ -943,7 +1043,7 @@
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
-        id: 8,
+        id: 12,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -957,32 +1057,18 @@
         materials: "Capellada sintética y textil, suela de goma."
       },
       {
-        id: 9,
+        id: 13,
         brand: "Nike",
         category: "deportivo",
         promo: false,
         name: "Nike TN Gris",
         price: 159900,
-        sizes: ["36", "37", "38", "39", "40", "41", "42", "43", "44"],
+        sizes: SIZES_36_44,
         image: "niketngris36al44.jpeg",
         images: ["niketngris36al44.jpeg"],
         description: "Diseño deportivo en tono gris con presencia marcada para diario.",
         specs: "Estructura envolvente, plantilla cómoda y suela resistente.",
         materials: "Textil y sintético, forro suave y suela de caucho."
-      },
-      {
-        id: 10,
-        brand: "Reebok",
-        category: "deportivo",
-        promo: false,
-        name: "Reebok Blanco Verde",
-        price: 159900,
-        sizes: ["36", "37", "38", "39", "40", "41", "42", "43", "44"],
-        image: "reebookblancoverde36al44.jpeg",
-        images: ["reebookblancoverde36al44.jpeg"],
-        description: "Combinación limpia en blanco y verde con comodidad para todo el día.",
-        specs: "Corte bajo, plantilla acolchada y suela duradera.",
-        materials: "Capellada sintética, forro textil y suela de goma."
       }
     ];
 
