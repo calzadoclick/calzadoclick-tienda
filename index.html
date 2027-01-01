@@ -261,7 +261,6 @@
       gap: 12px;
     }
 
-    /* Todas las marcas visibles en móvil y PC sin ocultar ninguna */
     .filters-wrap {
       display: flex;
       flex-wrap: wrap;
@@ -705,6 +704,8 @@
         <button type="button" class="filter-btn" onclick="setBrandFilter('Adidas', this)">Adidas</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('New Balance', this)">New Balance</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Lacoste', this)">Lacoste</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Louis Vuitton', this)">Louis Vuitton</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Off-White', this)">Off-White</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Dolce & Gabbana', this)">Dolce &amp; Gabbana</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Puma', this)">Puma</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Reebok', this)">Reebok</button>
@@ -765,7 +766,10 @@
           <li><a href="#catalogo-section" onclick="jumpToBrand('Adidas')">Adidas</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('New Balance')">New Balance</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Lacoste')">Lacoste</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Louis Vuitton')">Louis Vuitton</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Off-White')">Off-White</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Dolce & Gabbana')">Dolce &amp; Gabbana</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Puma')">Puma</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Reebok')">Reebok</a></li>
         </ul>
       </div>
@@ -864,6 +868,62 @@
       },
       {
         id: 2,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Air Jordan Retro 3 Blanco Gris Rojo",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "airjordanretro3blancogrisrojo40al44.jpeg",
+        images: ["airjordanretro3blancogrisrojo40al44.jpeg"],
+        description: "Silueta Retro 3 en combinación blanco, gris y rojo para uso urbano.",
+        specs: "Estructura firme, plantilla acolchada y suela de tracción.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 3,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Air Jordan Retro 6 Negro Plateado",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "airjordanretro6negroplateado40al44.jpeg",
+        images: ["airjordanretro6negroplateado40al44.jpeg"],
+        description: "Modelo Retro 6 en tono negro con detalles plateados.",
+        specs: "Lengüeta estructurada, amortiguación cómoda y suela firme.",
+        materials: "Capellada sintética, forro textil y suela de goma."
+      },
+      {
+        id: 4,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Jordan Flight Club 91 Negro Rojo Blanco",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "jordanflightclub91negrorojoblanco36al44.jpeg",
+        images: ["jordanflightclub91negrorojoblanco36al44.jpeg"],
+        description: "Diseño clásico noventero en negro, rojo y blanco.",
+        specs: "Soporte lateral, interior acolchado y suela duradera.",
+        materials: "Capellada sintética y textil, suela de caucho."
+      },
+      {
+        id: 5,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Jordan 1 Low Concord",
+        price: 159900,
+        sizes: ["36", "37", "38", "39"],
+        image: "jordan1lowconcord36al39.jpeg",
+        images: ["jordan1lowconcord36al39.jpeg"],
+        description: "Silueta clásica de corte bajo con estilo urbano limpio para diario.",
+        specs: "Confección de corte bajo, costuras reforzadas y plantilla acolchada.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 6,
         brand: "New Balance",
         category: "deportivo",
         promo: false,
@@ -901,7 +961,7 @@
         materials: "Textil, gamuza sintética y suela de goma."
       },
       {
-        id: 3,
+        id: 7,
         brand: "Lacoste",
         category: "urbano",
         promo: false,
@@ -927,21 +987,59 @@
         materials: "Capellada sintética y textil, forro interno cómodo."
       },
       {
-        id: 4,
-        brand: "Dolce & Gabbana",
-        category: "clasico",
+        id: 8,
+        brand: "Louis Vuitton",
+        category: "urbano",
         promo: false,
-        name: "Dolce & Gabbana Blanco",
+        name: "LV Trainer Maxi",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "dolce&gabbanablanco36al44.jpeg",
-        images: ["dolce&gabbanablanco36al44.jpeg"],
-        description: "Diseño limpio en tono blanco con presencia refinada para outfits casuales.",
-        specs: "Confección firme, costuras limpias y suela cómoda.",
-        materials: "Capellada sintética, forro interno y suela de caucho."
+        variants: [
+          {
+            label: "Blanco",
+            swatch: "#f5f5f7",
+            image: "louisvuittonlvtrainermaxinblanco36al44.jpeg",
+            images: ["louisvuittonlvtrainermaxinblanco36al44.jpeg"]
+          },
+          {
+            label: "Negro",
+            swatch: "#0d0d10",
+            image: "louisvuittonlvtrainermaxinegro36al44.jpeg",
+            images: ["louisvuittonlvtrainermaxinegro36al44.jpeg"]
+          }
+        ],
+        description: "Estilo urbano robusto con selector de color en la misma tarjeta.",
+        specs: "Estructura acolchada, costuras marcadas y suela resistente.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
-        id: 5,
+        id: 9,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
+        name: "Adidas SL 72 OG",
+        price: 159900,
+        sizes: SIZES_36_44,
+        variants: [
+          {
+            label: "Plateado Azul Marino",
+            swatch: "linear-gradient(90deg, #cbd5e1 50%, #1e3a8a 50%)",
+            image: "adidassl72ogplateadoazulmarino36al44.jpeg",
+            images: ["adidassl72ogplateadoazulmarino36al44.jpeg"]
+          },
+          {
+            label: "Rojo Blanco Crema",
+            swatch: "linear-gradient(90deg, #dc2626 50%, #f5f0e6 50%)",
+            image: "adidassl72ogrojoblancocrema36al44.jpeg",
+            images: ["adidassl72ogrojoblancocrema36al44.jpeg"]
+          }
+        ],
+        description: "Clásico retro ligero con dos combinaciones disponibles.",
+        specs: "Perfil bajo, plantilla cómoda y suela de tracción.",
+        materials: "Textil y sintético, suela de caucho."
+      },
+      {
+        id: 10,
         brand: "Adidas",
         category: "urbano",
         promo: false,
@@ -955,7 +1053,91 @@
         materials: "Cuero sintético, forro textil y suela de caucho."
       },
       {
-        id: 6,
+        id: 11,
+        brand: "Dolce & Gabbana",
+        category: "clasico",
+        promo: false,
+        name: "Dolce & Gabbana Blanco",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "dolce&gabbanablanco36al44.jpeg",
+        images: ["dolce&gabbanablanco36al44.jpeg"],
+        description: "Diseño limpio en tono blanco con presencia refinada para outfits casuales.",
+        specs: "Confección firme, costuras limpias y suela cómoda.",
+        materials: "Capellada sintética, forro interno y suela de caucho."
+      },
+      {
+        id: 12,
+        brand: "Off-White",
+        category: "urbano",
+        promo: false,
+        name: "Off-White Blanco Negro",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "offwhiteblanconegro36al44.jpeg",
+        images: ["offwhiteblanconegro36al44.jpeg"],
+        description: "Contraste blanco y negro de corte urbano para diario.",
+        specs: "Corte bajo, plantilla cómoda y suela resistente.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 13,
+        brand: "Puma",
+        category: "deportivo",
+        promo: false,
+        name: "Puma Roma BMW Negro",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "pumaromabmwnegro40al44.jpeg",
+        images: ["pumaromabmwnegro40al44.jpeg"],
+        description: "Modelo deportivo en negro con estética limpia para uso diario.",
+        specs: "Perfil bajo, entresuela ligera y suela de agarre.",
+        materials: "Sintético y textil, suela de caucho."
+      },
+      {
+        id: 14,
+        brand: "Reebok",
+        category: "deportivo",
+        promo: false,
+        name: "Reebok Blanco Verde",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "reebookblancoverde36al44.jpeg",
+        images: ["reebookblancoverde36al44.jpeg"],
+        description: "Combinación limpia en blanco y verde con comodidad para todo el día.",
+        specs: "Corte bajo, plantilla acolchada y suela duradera.",
+        materials: "Capellada sintética, forro textil y suela de goma."
+      },
+      {
+        id: 15,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike Shox R4",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "nikeshoxr440al44.jpeg",
+        images: ["nikeshoxr440al44.jpeg"],
+        description: "Silueta deportiva con columnas caracteristicas y uso diario.",
+        specs: "Estructura firme, plantilla cómoda y suela resistente.",
+        materials: "Sintético y textil, suela de caucho."
+      },
+      {
+        id: 16,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike V5K Blanco Plateado Negro",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "nikev5kblancoplateadonegros36al44.jpeg",
+        images: ["nikev5kblancoplateadonegros36al44.jpeg"],
+        description: "Estilo deportivo moderno en blanco, plateado y negro.",
+        specs: "Malla respirable, entresuela suave y suela de tracción.",
+        materials: "Textil, refuerzos sintéticos y suela de goma."
+      },
+      {
+        id: 17,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -969,7 +1151,7 @@
         materials: "Capellada en cuero sintético, forro interno textil y suela de caucho."
       },
       {
-        id: 7,
+        id: 18,
         brand: "Nike",
         category: "deportivo",
         promo: false,
@@ -987,21 +1169,7 @@
         materials: "Capellada sintética y textil, forro interno suave y suela resistente."
       },
       {
-        id: 8,
-        brand: "Jordan",
-        category: "clasico",
-        promo: false,
-        name: "Jordan 1 Low Concord",
-        price: 159900,
-        sizes: ["36", "37", "38", "39"],
-        image: "jordan1lowconcord36al39.jpeg",
-        images: ["jordan1lowconcord36al39.jpeg"],
-        description: "Silueta clásica de corte bajo con estilo urbano limpio para diario.",
-        specs: "Confección de corte bajo, costuras reforzadas y plantilla acolchada.",
-        materials: "Capellada sintética, forro textil y suela de caucho."
-      },
-      {
-        id: 9,
+        id: 19,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -1015,7 +1183,7 @@
         materials: "Capellada sintética y textil, suela de caucho."
       },
       {
-        id: 10,
+        id: 20,
         brand: "Nike",
         category: "deportivo",
         promo: false,
@@ -1029,7 +1197,7 @@
         materials: "Malla textil, refuerzos sintéticos y suela de goma."
       },
       {
-        id: 11,
+        id: 21,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -1043,7 +1211,7 @@
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
-        id: 12,
+        id: 22,
         brand: "Nike",
         category: "urbano",
         promo: false,
@@ -1057,7 +1225,7 @@
         materials: "Capellada sintética y textil, suela de goma."
       },
       {
-        id: 13,
+        id: 23,
         brand: "Nike",
         category: "deportivo",
         promo: false,
