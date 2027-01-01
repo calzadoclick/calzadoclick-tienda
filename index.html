@@ -534,11 +534,6 @@
     .zoom-box img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.15s ease-out; }
     .zoom-note { font-size: 0.76rem; color: var(--muted); margin-top: 6px; text-align: center; }
 
-    .thumbs-bar { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
-    .thumb-item { width: 56px; height: 56px; border-radius: 8px; overflow: hidden; border: 2px solid var(--border); cursor: pointer; padding: 0; background: var(--card); }
-    .thumb-item.active { border-color: var(--purple-bright); }
-    .thumb-item img { width: 100%; height: 100%; object-fit: cover; }
-
     .detail-col { display: flex; flex-direction: column; gap: 10px; }
     .detail-name { font-size: 1.35rem; font-weight: 800; }
     .detail-text { font-size: 0.9rem; color: var(--muted); }
@@ -639,15 +634,15 @@
         </div>
       </div>
       <div class="hero-media">
-        <img src="nikedunklowceleste36al39.jpeg" alt="Nike Dunk Low Celeste" onerror="this.style.display='none'" />
-        <img src="1nikeskeleton40al44.jpeg" alt="Nike Skeleton" onerror="this.style.display='none'" />
+        <img src="nikedunklowcelesteblanco36al39.jpeg" alt="Nike Dunk Low" onerror="this.style.display='none'" />
+        <img src="nikeairforceskeletonnegroblanco40al44.jpeg" alt="Nike Air Force Skeleton" onerror="this.style.display='none'" />
         <img src="jordanretro4negro36al44.jpeg" alt="Jordan Retro 4" onerror="this.style.display='none'" />
       </div>
     </section>
 
     <section class="cat-grid" aria-label="Categorías">
       <button type="button" class="cat-card" data-cat="urbano" onclick="selectCategory('urbano')">
-        <img src="nikedunklowceleste36al39.jpeg" alt="Estilo diario Nike y Urbanos" onerror="this.style.display='none'" />
+        <img src="nikedunklowcelesteblanco36al39.jpeg" alt="Estilo diario Nike y Urbanos" onerror="this.style.display='none'" />
         <div class="cat-overlay">
           <span>Estilo diario</span>
           <strong>Nike y Urbanos</strong>
@@ -661,7 +656,7 @@
         </div>
       </button>
       <button type="button" class="cat-card" data-cat="deportivo" onclick="selectCategory('deportivo')">
-        <img src="nikep600036al44.jpeg" alt="Deportivos" onerror="this.style.display='none'" />
+        <img src="nikep6000plateadonegro36al44.jpeg" alt="Deportivos" onerror="this.style.display='none'" />
         <div class="cat-overlay">
           <span>Rendimiento y movimiento</span>
           <strong>Deportivos</strong>
@@ -793,7 +788,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 CALZADOCLICK. Todos los derechos reservados.</span>
+      <span>© 2027 CALZADOCLICK. Todos los derechos reservados.</span>
       <span>Envío gratis • Caja incluida</span>
     </div>
   </footer>
@@ -838,6 +833,7 @@
     const WHATSAPP_NUMBER = "573206466252";
     const SIZES_36_44 = ["36", "37", "38", "39", "40", "41", "42", "43", "44"];
     const SIZES_40_44 = ["40", "41", "42", "43", "44"];
+    const SIZES_36_39 = ["36", "37", "38", "39"];
 
     const PRODUCTS = [
       {
@@ -849,18 +845,10 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          {
-            label: "Negro",
-            swatch: "#0d0d10",
-            image: "jordanretro4negro36al44.jpeg",
-            images: ["jordanretro4negro36al44.jpeg"]
-          },
-          {
-            label: "Negro Blanco",
-            swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)",
-            image: "jordanretro4negroblanco36al44.jpeg",
-            images: ["jordanretro4negroblanco36al44.jpeg"]
-          }
+          { label: "Negro", swatch: "#0d0d10", image: "jordanretro4negro36al44.jpeg" },
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "jordanretro4negroblanco36al44.jpeg" },
+          { label: "Negro Rojo", swatch: "linear-gradient(90deg, #0d0d10 50%, #dc2626 50%)", image: "jordanretro4negrorojo36al44.jpeg" },
+          { label: "Blanco Azul", swatch: "linear-gradient(90deg, #f5f5f7 50%, #2563eb 50%)", image: "jordanretro4blancoazul36al44.jpeg" }
         ],
         description: "Diseño icónico Retro 4 con selector de color en la misma tarjeta.",
         specs: "Estructura firme, paneles laterales y suela de alta tracción.",
@@ -871,12 +859,14 @@
         brand: "Jordan",
         category: "clasico",
         promo: false,
-        name: "Air Jordan Retro 3 Blanco Gris Rojo",
+        name: "Jordan Retro 3",
         price: 159900,
-        sizes: SIZES_40_44,
-        image: "airjordanretro3blancogrisrojo40al44.jpeg",
-        images: ["airjordanretro3blancogrisrojo40al44.jpeg"],
-        description: "Silueta Retro 3 en combinación blanco, gris y rojo para uso urbano.",
+        sizes: SIZES_36_44,
+        variants: [
+          { label: "Blanco Gris", swatch: "linear-gradient(90deg, #f5f5f7 50%, #6b7280 50%)", image: "jordanretro3blancogris36al44.jpeg" },
+          { label: "Negro", swatch: "#0d0d10", image: "jordanretro3negro36al44.jpeg" }
+        ],
+        description: "Silueta Retro 3 con dos combinaciones para uso diario.",
         specs: "Estructura firme, plantilla acolchada y suela de tracción.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
@@ -885,11 +875,10 @@
         brand: "Jordan",
         category: "clasico",
         promo: false,
-        name: "Air Jordan Retro 6 Negro Plateado",
+        name: "Jordan Retro 6 Negro Plateado",
         price: 159900,
         sizes: SIZES_40_44,
-        image: "airjordanretro6negroplateado40al44.jpeg",
-        images: ["airjordanretro6negroplateado40al44.jpeg"],
+        image: "jordanretro6negroplateado40al44.jpeg",
         description: "Modelo Retro 6 en tono negro con detalles plateados.",
         specs: "Lengüeta estructurada, amortiguación cómoda y suela firme.",
         materials: "Capellada sintética, forro textil y suela de goma."
@@ -899,12 +888,11 @@
         brand: "Jordan",
         category: "clasico",
         promo: false,
-        name: "Jordan Flight Club 91 Negro Rojo Blanco",
+        name: "Jordan Flight Club 91",
         price: 159900,
-        sizes: SIZES_36_44,
-        image: "jordanflightclub91negrorojoblanco36al44.jpeg",
-        images: ["jordanflightclub91negrorojoblanco36al44.jpeg"],
-        description: "Diseño clásico noventero en negro, rojo y blanco.",
+        sizes: SIZES_40_44,
+        image: "jordanflightclub91negrorojo40al44.jpeg",
+        description: "Diseño clásico noventero en negro y rojo.",
         specs: "Soporte lateral, interior acolchado y suela duradera.",
         materials: "Capellada sintética y textil, suela de caucho."
       },
@@ -915,10 +903,9 @@
         promo: false,
         name: "Jordan 1 Low Concord",
         price: 159900,
-        sizes: ["36", "37", "38", "39"],
-        image: "jordan1lowconcord36al39.jpeg",
-        images: ["jordan1lowconcord36al39.jpeg"],
-        description: "Silueta clásica de corte bajo con estilo urbano limpio para diario.",
+        sizes: SIZES_36_39,
+        image: "jordan1lowconcordnegroblanco36al39.jpeg",
+        description: "Silueta clásica de corte bajo con estilo urbano limpio.",
         specs: "Confección de corte bajo, costuras reforzadas y plantilla acolchada.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
@@ -931,30 +918,10 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          {
-            label: "Café Taupe",
-            swatch: "#7c6556",
-            image: "newbalance9060cafetaupe36al44.jpeg",
-            images: ["newbalance9060cafetaupe36al44.jpeg"]
-          },
-          {
-            label: "Crema Gris",
-            swatch: "linear-gradient(90deg, #dfd7cb 50%, #9ca3af 50%)",
-            image: "newbalance9060cremagris36al44.jpeg",
-            images: ["newbalance9060cremagris36al44.jpeg"]
-          },
-          {
-            label: "Gris Blanco",
-            swatch: "linear-gradient(90deg, #6b7280 50%, #f3f4f6 50%)",
-            image: "newbalance9060grisblanco36al44.jpeg",
-            images: ["newbalance9060grisblanco36al44.jpeg"]
-          },
-          {
-            label: "Negro Gris",
-            swatch: "linear-gradient(90deg, #111827 50%, #6b7280 50%)",
-            image: "newbalance9060negrogris36al44.jpeg",
-            images: ["newbalance9060negrogris36al44.jpeg"]
-          }
+          { label: "Café Taupe", swatch: "#7c6556", image: "newbalance9060cafetaupe36al44.jpeg" },
+          { label: "Crema Gris", swatch: "linear-gradient(90deg, #dfd7cb 50%, #9ca3af 50%)", image: "newbalance9060cremagris36al44.jpeg" },
+          { label: "Gris Blanco", swatch: "linear-gradient(90deg, #6b7280 50%, #f3f4f6 50%)", image: "newbalance9060grisblanco36al44.jpeg" },
+          { label: "Negro Gris", swatch: "linear-gradient(90deg, #111827 50%, #6b7280 50%)", image: "newbalance9060negrogris36al44.jpeg" }
         ],
         description: "Silueta 9060 con amortiguación envolvente y varios tonos disponibles.",
         specs: "Entresuela acolchada, malla respirable y suela con agarre.",
@@ -969,18 +936,8 @@
         price: 159900,
         sizes: SIZES_40_44,
         variants: [
-          {
-            label: "Negro",
-            swatch: "#0d0d10",
-            image: "lacosteeliteactivenegro40al44.jpeg",
-            images: ["lacosteeliteactivenegro40al44.jpeg"]
-          },
-          {
-            label: "Blanco",
-            swatch: "#f5f5f7",
-            image: "lacosteeliteactiveblanco40al44.jpeg",
-            images: ["lacosteeliteactiveblanco40al44.jpeg"]
-          }
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "lacosteeliteactivenegroblanco40al44.jpeg" },
+          { label: "Blanco Gris", swatch: "linear-gradient(90deg, #f5f5f7 50%, #9ca3af 50%)", image: "lacosteeliteactiveblancogris40al44.jpeg" }
         ],
         description: "Modelo urbano elegante con comodidad para uso diario.",
         specs: "Corte bajo, plantilla suave y suela resistente.",
@@ -995,18 +952,8 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          {
-            label: "Blanco",
-            swatch: "#f5f5f7",
-            image: "louisvuittonlvtrainermaxinblanco36al44.jpeg",
-            images: ["louisvuittonlvtrainermaxinblanco36al44.jpeg"]
-          },
-          {
-            label: "Negro",
-            swatch: "#0d0d10",
-            image: "louisvuittonlvtrainermaxinegro36al44.jpeg",
-            images: ["louisvuittonlvtrainermaxinegro36al44.jpeg"]
-          }
+          { label: "Blanco Brillante", swatch: "#f5f5f7", image: "louisvuittonlvtrainermaxinblancobrillante36al44.jpeg" },
+          { label: "Negro Brillante", swatch: "#0d0d10", image: "louisvuittonlvtrainermaxinegrobrillante36al44.jpeg" }
         ],
         description: "Estilo urbano robusto con selector de color en la misma tarjeta.",
         specs: "Estructura acolchada, costuras marcadas y suela resistente.",
@@ -1019,20 +966,10 @@
         promo: false,
         name: "Adidas SL 72 OG",
         price: 159900,
-        sizes: SIZES_36_44,
+        sizes: SIZES_36_39,
         variants: [
-          {
-            label: "Plateado Azul Marino",
-            swatch: "linear-gradient(90deg, #cbd5e1 50%, #1e3a8a 50%)",
-            image: "adidassl72ogplateadoazulmarino36al44.jpeg",
-            images: ["adidassl72ogplateadoazulmarino36al44.jpeg"]
-          },
-          {
-            label: "Rojo Blanco Crema",
-            swatch: "linear-gradient(90deg, #dc2626 50%, #f5f0e6 50%)",
-            image: "adidassl72ogrojoblancocrema36al44.jpeg",
-            images: ["adidassl72ogrojoblancocrema36al44.jpeg"]
-          }
+          { label: "Plateado Azul", swatch: "linear-gradient(90deg, #cbd5e1 50%, #1e3a8a 50%)", image: "adidassl72ogplateadoazul36al39.jpeg" },
+          { label: "Rojo Blanco", swatch: "linear-gradient(90deg, #dc2626 50%, #f5f5f7 50%)", image: "adidassl72ogrojoblanco36al39.jpeg" }
         ],
         description: "Clásico retro ligero con dos combinaciones disponibles.",
         specs: "Perfil bajo, plantilla cómoda y suela de tracción.",
@@ -1043,17 +980,29 @@
         brand: "Adidas",
         category: "urbano",
         promo: false,
+        name: "Adidas Adizero",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "adidasadizeronegroblanco36al44.jpeg",
+        description: "Modelo ligero en negro y blanco para uso diario.",
+        specs: "Estructura flexible, plantilla suave y suela firme.",
+        materials: "Textil y sintético, suela de goma."
+      },
+      {
+        id: 11,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
         name: "Adidas Superstar",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "adidassuperstar36al44.jpeg",
-        images: ["adidassuperstar36al44.jpeg"],
-        description: "Clásico urbano atemporal con puntera icónica y uso diario.",
+        image: "adidassuperstarblanconegro36al44.jpeg",
+        description: "Clásico urbano atemporal con puntera icónica.",
         specs: "Corte bajo, plantilla acolchada y suela de goma.",
         materials: "Cuero sintético, forro textil y suela de caucho."
       },
       {
-        id: 11,
+        id: 12,
         brand: "Dolce & Gabbana",
         category: "clasico",
         promo: false,
@@ -1061,13 +1010,12 @@
         price: 159900,
         sizes: SIZES_36_44,
         image: "dolce&gabbanablanco36al44.jpeg",
-        images: ["dolce&gabbanablanco36al44.jpeg"],
-        description: "Diseño limpio en tono blanco con presencia refinada para outfits casuales.",
+        description: "Diseño limpio en tono blanco para outfits casuales.",
         specs: "Confección firme, costuras limpias y suela cómoda.",
         materials: "Capellada sintética, forro interno y suela de caucho."
       },
       {
-        id: 12,
+        id: 13,
         brand: "Off-White",
         category: "urbano",
         promo: false,
@@ -1075,112 +1023,90 @@
         price: 159900,
         sizes: SIZES_36_44,
         image: "offwhiteblanconegro36al44.jpeg",
-        images: ["offwhiteblanconegro36al44.jpeg"],
         description: "Contraste blanco y negro de corte urbano para diario.",
         specs: "Corte bajo, plantilla cómoda y suela resistente.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
-        id: 13,
+        id: 14,
         brand: "Puma",
         category: "deportivo",
         promo: false,
-        name: "Puma Roma BMW Negro",
+        name: "Puma Roma BMW",
         price: 159900,
         sizes: SIZES_40_44,
-        image: "pumaromabmwnegro40al44.jpeg",
-        images: ["pumaromabmwnegro40al44.jpeg"],
-        description: "Modelo deportivo en negro con estética limpia para uso diario.",
+        image: "pumaromabmwnegroblanco40al44.jpeg",
+        description: "Modelo deportivo en negro y blanco con estética limpia.",
         specs: "Perfil bajo, entresuela ligera y suela de agarre.",
         materials: "Sintético y textil, suela de caucho."
       },
       {
-        id: 14,
+        id: 15,
         brand: "Reebok",
         category: "deportivo",
         promo: false,
-        name: "Reebok Blanco Verde",
+        name: "Reebok Blanco",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "reebookblancoverde36al44.jpeg",
-        images: ["reebookblancoverde36al44.jpeg"],
-        description: "Combinación limpia en blanco y verde con comodidad para todo el día.",
+        image: "reebookblanco36al44.jpeg",
+        description: "Diseño limpio en blanco con comodidad para todo el día.",
         specs: "Corte bajo, plantilla acolchada y suela duradera.",
         materials: "Capellada sintética, forro textil y suela de goma."
       },
       {
-        id: 15,
-        brand: "Nike",
-        category: "deportivo",
-        promo: false,
-        name: "Nike Shox R4",
-        price: 159900,
-        sizes: SIZES_40_44,
-        image: "nikeshoxr440al44.jpeg",
-        images: ["nikeshoxr440al44.jpeg"],
-        description: "Silueta deportiva con columnas caracteristicas y uso diario.",
-        specs: "Estructura firme, plantilla cómoda y suela resistente.",
-        materials: "Sintético y textil, suela de caucho."
-      },
-      {
         id: 16,
         brand: "Nike",
-        category: "deportivo",
+        category: "urbano",
         promo: false,
-        name: "Nike V5K Blanco Plateado Negro",
+        name: "Nike Air Force Skeleton",
         price: 159900,
-        sizes: SIZES_36_44,
-        image: "nikev5kblancoplateadonegros36al44.jpeg",
-        images: ["nikev5kblancoplateadonegros36al44.jpeg"],
-        description: "Estilo deportivo moderno en blanco, plateado y negro.",
-        specs: "Malla respirable, entresuela suave y suela de tracción.",
-        materials: "Textil, refuerzos sintéticos y suela de goma."
+        sizes: SIZES_40_44,
+        image: "nikeairforceskeletonnegroblanco40al44.jpeg",
+        description: "Zapatilla urbana en negro y blanco con detalle lateral.",
+        specs: "Confección de corte bajo, plantilla cómoda y suela firme.",
+        materials: "Capellada sintética y textil, forro interno suave."
       },
       {
         id: 17,
         brand: "Nike",
-        category: "urbano",
+        category: "deportivo",
         promo: false,
-        name: "Nike Dunk Low Celeste",
+        name: "Nike Air Max 95",
         price: 159900,
-        sizes: ["36", "37", "38", "39"],
-        image: "nikedunklowceleste36al39.jpeg",
-        images: ["nikedunklowceleste36al39.jpeg"],
-        description: "Zapatilla urbana de corte bajo en tono celeste y blanco, ideal para uso diario.",
-        specs: "Confección de corte bajo, costuras reforzadas y plantilla acolchada.",
-        materials: "Capellada en cuero sintético, forro interno textil y suela de caucho."
+        sizes: SIZES_40_44,
+        image: "nikeairmax95marrongris40al44.jpeg",
+        description: "Silueta deportiva en marrón y gris con gran presencia.",
+        specs: "Paneles en capas, plantilla acolchada y suela resistente.",
+        materials: "Textil y sintético, suela de caucho."
       },
       {
         id: 18,
         brand: "Nike",
-        category: "deportivo",
+        category: "urbano",
         promo: false,
-        name: "Nike Skeleton",
+        name: "Nike Cortez Rosa Pastel",
         price: 159900,
-        sizes: SIZES_40_44,
-        image: "1nikeskeleton40al44.jpeg",
-        images: [
-          "1nikeskeleton40al44.jpeg",
-          "2nikeskeleton40al44.jpeg",
-          "3nikeskeleton40al44.jpeg"
-        ],
-        description: "Zapatilla urbana en tono negro con detalle lateral estilo esqueleto.",
-        specs: "Confección de corte bajo, plantilla cómoda y suela con tracción firme.",
-        materials: "Capellada sintética y textil, forro interno suave y suela resistente."
+        sizes: SIZES_36_39,
+        image: "nikecortezrosapastel36al39.jpeg",
+        description: "Clásico retro ligero en tono rosa pastel.",
+        specs: "Entresuela acolchada, corte bajo y agarre confiable.",
+        materials: "Capellada sintética y textil, suela de caucho."
       },
       {
         id: 19,
         brand: "Nike",
         category: "urbano",
         promo: false,
-        name: "Nike Cortez",
+        name: "Nike Dunk Low",
         price: 159900,
-        sizes: ["36", "37", "38", "39"],
-        image: "nikecortez36al39.jpeg",
-        images: ["nikecortez36al39.jpeg"],
-        description: "Clásico retro de perfil bajo, ligero y cómodo para caminar todo el día.",
-        specs: "Entresuela acolchada, corte bajo y agarre confiable.",
-        materials: "Capellada sintética y textil, suela de caucho."
+        sizes: SIZES_36_39,
+        variants: [
+          { label: "Celeste Blanco", swatch: "linear-gradient(90deg, #7dd3fc 50%, #f5f5f7 50%)", image: "nikedunklowcelesteblanco36al39.jpeg" },
+          { label: "Marrón Blanco", swatch: "linear-gradient(90deg, #78350f 50%, #f5f5f7 50%)", image: "nikedunklowmarronblanco36al39.jpeg" }
+        ],
+        description: "Zapatilla urbana de corte bajo con dos tonos disponibles.",
+        specs: "Costuras reforzadas, plantilla acolchada y suela firme.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
         id: 20,
@@ -1190,9 +1116,8 @@
         name: "Nike P-6000",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "nikep600036al44.jpeg",
-        images: ["nikep600036al44.jpeg"],
-        description: "Estética running de los 2000 con malla transpirable y gran comodidad.",
+        image: "nikep6000plateadonegro36al44.jpeg",
+        description: "Estética running en plateado y negro con malla transpirable.",
         specs: "Paneles respirables, plantilla suave y suela de tracción.",
         materials: "Malla textil, refuerzos sintéticos y suela de goma."
       },
@@ -1204,9 +1129,8 @@
         name: "Nike Reverse Low",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "nikereverselow36al44.jpeg",
-        images: ["nikereverselow36al44.jpeg"],
-        description: "Zapatilla urbana versátil de corte bajo pensada para uso cotidiano.",
+        image: "nikereverselowrojonegro36al44.jpeg",
+        description: "Zapatilla urbana en rojo y negro para uso cotidiano.",
         specs: "Costuras reforzadas, interior acolchado y suela firme.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
@@ -1215,28 +1139,68 @@
         brand: "Nike",
         category: "urbano",
         promo: false,
-        name: "Nike SB Dunk Low",
+        name: "Nike SB Blanco Negro",
         price: 159900,
-        sizes: ["36", "37", "38", "39"],
-        image: "nikesbdunklow36al39.jpeg",
-        images: ["nikesbdunklow36al39.jpeg"],
-        description: "Modelo skate-urbano con lengüeta acolchada y gran estabilidad.",
+        sizes: SIZES_36_44,
+        image: "nikesbblanconegro36al44.jpeg",
+        description: "Modelo urbano en blanco y negro con lengüeta acolchada.",
         specs: "Corte bajo, acolchado extra y suela de tracción.",
         materials: "Capellada sintética y textil, suela de goma."
       },
       {
         id: 23,
         brand: "Nike",
-        category: "deportivo",
+        category: "urbano",
         promo: false,
-        name: "Nike TN Gris",
+        name: "Nike SB Dunk Low",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "niketngris36al44.jpeg",
-        images: ["niketngris36al44.jpeg"],
-        description: "Diseño deportivo en tono gris con presencia marcada para diario.",
+        variants: [
+          { label: "Blanco Rosa", swatch: "linear-gradient(90deg, #f5f5f7 50%, #f9a8d4 50%)", image: "nikesbdunklowblancorosa36al39.jpeg" },
+          { label: "Osito Blanco Café", swatch: "linear-gradient(90deg, #f5f5f7 50%, #92400e 50%)", image: "nikesbdunkositoblancocafe36al44.jpeg" }
+        ],
+        description: "Ediciones SB Dunk Low con selector de color en la misma tarjeta.",
+        specs: "Corte bajo, acolchado extra y suela de tracción.",
+        materials: "Capellada sintética y textil, suela de goma."
+      },
+      {
+        id: 24,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike Shox R4",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "nikeshoxr4negroplateado40al44.jpeg",
+        description: "Silueta deportiva en negro y plateado para uso diario.",
+        specs: "Estructura firme, plantilla cómoda y suela resistente.",
+        materials: "Sintético y textil, suela de caucho."
+      },
+      {
+        id: 25,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike TN Negro Gris",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "niketnnegrogris36al44.jpeg",
+        description: "Diseño deportivo en negro y gris con presencia marcada.",
         specs: "Estructura envolvente, plantilla cómoda y suela resistente.",
         materials: "Textil y sintético, forro suave y suela de caucho."
+      },
+      {
+        id: 26,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike V5K",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "nikev5kblancoplateado36al39.jpeg",
+        description: "Estilo deportivo en blanco y plateado para uso diario.",
+        specs: "Malla respirable, entresuela suave y suela de tracción.",
+        materials: "Textil, refuerzos sintéticos y suela de goma."
       }
     ];
 
@@ -1260,14 +1224,10 @@
       return null;
     }
 
-    function getProductPhotos(product) {
+    function getProductPhoto(product) {
       const variant = getActiveVariant(product);
-      if (variant) {
-        if (Array.isArray(variant.images) && variant.images.length > 0) return variant.images.filter(Boolean);
-        return variant.image ? [variant.image] : [];
-      }
-      if (Array.isArray(product.images) && product.images.length > 0) return product.images.filter(Boolean);
-      return product.image ? [product.image] : [];
+      if (variant) return variant.image || "";
+      return product.image || "";
     }
 
     function getDefaultSizeForProduct(product) {
@@ -1398,9 +1358,9 @@
           : getDefaultSizeForProduct(product);
         const variant = getActiveVariant(product);
         const activeIdx = selectedVariants[product.id] ?? 0;
-        const firstPhoto = getProductPhotos(product)[0] || "";
-        const imageHTML = firstPhoto
-          ? `<img src="${firstPhoto}" alt="${product.name}" onerror="this.style.display='none'" />`
+        const photo = getProductPhoto(product);
+        const imageHTML = photo
+          ? `<img src="${photo}" alt="${product.name}" onerror="this.style.display='none'" />`
           : `<div class="no-img-placeholder">Foto próximamente</div>`;
         const promoBadge = product.promo ? `<span class="promo-tag">PROMO</span>` : "";
 
@@ -1454,18 +1414,11 @@
         : getDefaultSizeForProduct(product);
       const variant = getActiveVariant(product);
       const activeIdx = selectedVariants[product.id] ?? 0;
-      const photos = getProductPhotos(product);
+      const photo = getProductPhoto(product);
 
-      const mainImgHTML = photos.length > 0
-        ? `<img id="detail-zoom-img" src="${photos[0]}" alt="${product.name}" onerror="this.style.display='none'" />`
+      const mainImgHTML = photo
+        ? `<img id="detail-zoom-img" src="${photo}" alt="${product.name}" onerror="this.style.display='none'" />`
         : `<div class="no-img-placeholder">Foto próximamente</div>`;
-
-      const thumbsHTML = photos.length > 1
-        ? `<div class="thumbs-bar">${photos.map((src, idx) => `
-            <button type="button" class="thumb-item ${idx === 0 ? "active" : ""}" onclick="switchDetailPhoto('${src}', this)">
-              <img src="${src}" alt="Foto ${idx + 1}" onerror="this.parentElement.style.display='none'" />
-            </button>`).join("")}</div>`
-        : "";
 
       const detailVariantsHTML = Array.isArray(product.variants) && product.variants.length > 0
         ? `<div class="variants-row">
@@ -1492,8 +1445,7 @@
           <div class="zoom-box" id="zoom-box" onmousemove="moveZoom(event)" onmouseleave="leaveZoom()" onclick="toggleTouchZoom(event)">
             ${mainImgHTML}
           </div>
-          ${photos.length > 0 ? `<div class="zoom-note">Pasa el cursor (o toca la foto) para hacer zoom</div>` : ""}
-          ${thumbsHTML}
+          ${photo ? `<div class="zoom-note">Pasa el cursor (o toca la foto) para hacer zoom</div>` : ""}
         </div>
         <div class="detail-col">
           <div class="card-brand">${product.brand}${product.promo ? " • PROMOCIÓN" : ""}</div>
@@ -1515,15 +1467,6 @@
     }
 
     function closeDetailModal() { document.getElementById("detail-modal").classList.remove("open"); }
-
-    function switchDetailPhoto(src, btn) {
-      const img = document.getElementById("detail-zoom-img");
-      if (img) { img.style.display = ""; img.src = src; img.style.transform = "scale(1)"; img.style.transformOrigin = "center center"; }
-      touchZoomActive = false;
-      document.getElementById("zoom-box")?.classList.remove("zoomed");
-      document.querySelectorAll(".thumb-item").forEach(t => t.classList.remove("active"));
-      if (btn) btn.classList.add("active");
-    }
 
     function applyZoomAt(clientX, clientY, scaleVal) {
       const box = document.getElementById("zoom-box");
