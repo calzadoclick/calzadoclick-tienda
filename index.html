@@ -698,7 +698,10 @@
         <button type="button" class="filter-btn" onclick="setBrandFilter('Jordan', this)">Jordan</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Adidas', this)">Adidas</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('New Balance', this)">New Balance</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Skechers', this)">Skechers</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('On', this)">On</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Vans', this)">Vans</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Diesel', this)">Diesel</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Amiri', this)">Amiri</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Lacoste', this)">Lacoste</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Louis Vuitton', this)">Louis Vuitton</button>
@@ -762,7 +765,10 @@
           <li><a href="#catalogo-section" onclick="jumpToBrand('Jordan')">Jordan</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Adidas')">Adidas</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('New Balance')">New Balance</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Skechers')">Skechers</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('On')">On</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Vans')">Vans</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Diesel')">Diesel</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Amiri')">Amiri</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Lacoste')">Lacoste</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Louis Vuitton')">Louis Vuitton</a></li>
@@ -852,9 +858,10 @@
           { label: "Negro", swatch: "#0d0d10", image: "jordanretro4negro36al44.jpeg", sizes: SIZES_36_44 },
           { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "jordanretro4negroblanco36al44.jpeg", sizes: SIZES_36_44 },
           { label: "Negro Rojo", swatch: "linear-gradient(90deg, #0d0d10 50%, #dc2626 50%)", image: "jordanretro4negrorojo36al44.jpeg", sizes: SIZES_36_44 },
-          { label: "Blanco Azul", swatch: "linear-gradient(90deg, #f5f5f7 50%, #2563eb 50%)", image: "jordanretro4blancoazul36al44.jpeg", sizes: SIZES_36_44 }
+          { label: "Blanco Azul", swatch: "linear-gradient(90deg, #f5f5f7 50%, #2563eb 50%)", image: "jordanretro4blancoazul36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Blanco Verde", swatch: "linear-gradient(90deg, #f5f5f7 50%, #16a34a 50%)", image: "jordanretro4blancoverde40al44.jpeg", sizes: SIZES_40_44 }
         ],
-        description: "Diseño icónico Retro 4 con selector de color en la misma tarjeta.",
+        description: "Diseño icónico Retro 4; Blanco Verde disponible en 40–44.",
         specs: "Estructura firme, paneles laterales y suela de alta tracción.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
@@ -924,6 +931,48 @@
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
+        id: 33,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Jordan 1 Low Paris Blanco Gris",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "jordan1lowparisblancogris36al39.jpeg",
+        description: "Corte bajo en blanco y gris con estética limpia.",
+        specs: "Confección firme, costuras limpias y plantilla acolchada.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 34,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Jordan 1 Mid Bota",
+        price: 159900,
+        sizes: SIZES_36_39,
+        variants: [
+          { label: "Blanco Rosado", swatch: "linear-gradient(90deg, #f5f5f7 50%, #f472b6 50%)", image: "jordan1midbotablancorosado36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Crema Azul", swatch: "linear-gradient(90deg, #e7e5e4 50%, #2563eb 50%)", image: "jordan1midbotacremaazul36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Media bota con soporte en tobillo y dos combinaciones.",
+        specs: "Cuello acolchado, estructura firme y suela de tracción.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 35,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Jordan Retro 1 Bota Negro Morado",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "jordanretro1botanegromorado36al39.jpeg",
+        description: "Bota clásica en negro y morado con presencia marcada.",
+        specs: "Soporte de tobillo, costuras reforzadas y suela firme.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
         id: 6,
         brand: "New Balance",
         category: "deportivo",
@@ -940,6 +989,32 @@
         description: "Silueta 9060 con amortiguación envolvente y varios tonos disponibles.",
         specs: "Entresuela acolchada, malla respirable y suela con agarre.",
         materials: "Textil, gamuza sintética y suela de goma."
+      },
+      {
+        id: 36,
+        brand: "New Balance",
+        category: "deportivo",
+        promo: false,
+        name: "New Balance 530 Blanco Gris",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "newbalance530blancogris36al44.jpeg",
+        description: "Estilo retro running ligero en blanco y gris.",
+        specs: "Malla respirable, amortiguación cómoda y suela firme.",
+        materials: "Textil, refuerzos sintéticos y suela de goma."
+      },
+      {
+        id: 37,
+        brand: "New Balance",
+        category: "urbano",
+        promo: false,
+        name: "New Balance Ellipse Blanco Verde",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "newbalanceellipseblancoverde36al39.jpeg",
+        description: "Diseño urbano en blanco y verde para uso cotidiano.",
+        specs: "Corte bajo, plantilla suave y suela de tracción.",
+        materials: "Sintético, textil y suela de caucho."
       },
       {
         id: 28,
@@ -959,11 +1034,14 @@
         brand: "On",
         category: "deportivo",
         promo: false,
-        name: "On Cloudultra 3 Gris Blanco",
+        name: "On Cloudultra 3",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "oncloudultra3grisblanco36al44.jpeg",
-        description: "Modelo deportivo en gris y blanco con confort prolongado.",
+        variants: [
+          { label: "Gris Blanco", swatch: "linear-gradient(90deg, #6b7280 50%, #f5f5f7 50%)", image: "oncloudultra3grisblanco36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Crema Blanco", swatch: "linear-gradient(90deg, #e7e5e4 50%, #f5f5f7 50%)", image: "oncloudultra3cremablanco36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Confort prolongado; Gris Blanco en 36–44 y Crema Blanco en 36–39.",
         specs: "Estructura envolvente, plantilla cómoda y suela firme.",
         materials: "Textil técnico, refuerzos sintéticos y suela de goma."
       },
@@ -979,6 +1057,39 @@
         description: "Estilo urbano en verde y blanco con suela marcada.",
         specs: "Paneles contrastados, interior acolchado y suela resistente.",
         materials: "Sintético, textil y suela de caucho."
+      },
+      {
+        id: 38,
+        brand: "Diesel",
+        category: "urbano",
+        promo: false,
+        name: "Diesel",
+        price: 159900,
+        sizes: SIZES_40_44,
+        variants: [
+          { label: "Negro", swatch: "#0d0d10", image: "dieselnegro40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "dieselnegroblanco40al44.jpeg", sizes: SIZES_40_44 }
+        ],
+        description: "Estilo urbano firme en dos combinaciones disponibles.",
+        specs: "Estructura resistente, plantilla cómoda y suela duradera.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 39,
+        brand: "Vans",
+        category: "urbano",
+        promo: false,
+        name: "Vans SK8 Low",
+        price: 159900,
+        sizes: SIZES_40_44,
+        variants: [
+          { label: "Azul Blanco", swatch: "linear-gradient(90deg, #2563eb 50%, #f5f5f7 50%)", image: "vanssk8lowazulblanco40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Blanco Negro", swatch: "linear-gradient(90deg, #f5f5f7 50%, #0d0d10 50%)", image: "vanssk8lowblanconegro40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "vanssk8lownegroblanco40al44.jpeg", sizes: SIZES_40_44 }
+        ],
+        description: "Clásico skate de corte bajo con tres tonos disponibles.",
+        specs: "Corte bajo, acolchado interno y suela vulcanizada.",
+        materials: "Lona/sintético y suela de caucho."
       },
       {
         id: 7,
@@ -1013,6 +1124,22 @@
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
+        id: 40,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
+        name: "Adidas Campus",
+        price: 159900,
+        sizes: SIZES_36_39,
+        variants: [
+          { label: "Beige Blanco", swatch: "linear-gradient(90deg, #d6c7b2 50%, #f5f5f7 50%)", image: "adidascampusbeigeblanco36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "adidascampusnegroblanco36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Clásico urbano con lengüeta acolchada y dos tonos.",
+        specs: "Corte bajo, interior cómodo y suela de goma.",
+        materials: "Gamuza sintética, forro textil y suela de caucho."
+      },
+      {
         id: 9,
         brand: "Adidas",
         category: "urbano",
@@ -1033,13 +1160,55 @@
         brand: "Adidas",
         category: "urbano",
         promo: false,
-        name: "Adidas Samba Blanco Gris",
+        name: "Adidas Samba",
         price: 159900,
         sizes: SIZES_36_39,
-        image: "adidassambablancogris36al39.jpeg",
-        description: "Clásico urbano de corte bajo en blanco y gris.",
+        variants: [
+          { label: "Blanco Gris", swatch: "linear-gradient(90deg, #f5f5f7 50%, #9ca3af 50%)", image: "adidassambablancogris36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Blanco Crema", swatch: "linear-gradient(90deg, #f5f5f7 50%, #e7e5e4 50%)", image: "adidassambablancocrema36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Clásico urbano de corte bajo en dos tonos disponibles.",
         specs: "Estructura ligera, plantilla cómoda y suela de goma.",
         materials: "Capellada sintética y suela de caucho."
+      },
+      {
+        id: 41,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
+        name: "Adidas Glow Blanco Morado",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "adidasglowblancomorado36al39.jpeg",
+        description: "Estilo urbano en blanco y morado para uso diario.",
+        specs: "Corte bajo, plantilla suave y suela firme.",
+        materials: "Sintético, textil y suela de caucho."
+      },
+      {
+        id: 42,
+        brand: "Adidas",
+        category: "deportivo",
+        promo: false,
+        name: "Adidas Supernova Glide Blanco Crema",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "adidassupernovaglideblancocrema36al39.jpeg",
+        description: "Modelo deportivo ligero en blanco y crema.",
+        specs: "Malla respirable, amortiguación cómoda y suela de agarre.",
+        materials: "Textil, refuerzos sintéticos y suela de goma."
+      },
+      {
+        id: 43,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
+        name: "Adidas Tres Crun Blanco Morado",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "adidastrescrunblancomorado36al39.jpeg",
+        description: "Zapatilla urbana en blanco y morado con detalle moderno.",
+        specs: "Corte bajo, interior cómodo y suela resistente.",
+        materials: "Sintético, textil y suela de caucho."
       },
       {
         id: 10,
@@ -1062,8 +1231,12 @@
         name: "Adidas Superstar",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "adidassuperstarblanconegro36al44.jpeg",
-        description: "Clásico urbano atemporal con puntera icónica.",
+        variants: [
+          { label: "Blanco Negro", swatch: "linear-gradient(90deg, #f5f5f7 50%, #0d0d10 50%)", image: "adidassuperstarblanconegro36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Blanco Azul", swatch: "linear-gradient(90deg, #f5f5f7 50%, #2563eb 50%)", image: "adidassuperstarblancoazul36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Blanco Vinotinto", swatch: "linear-gradient(90deg, #f5f5f7 50%, #7f1d1d 50%)", image: "adidassuperstarblancovinotinto36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Clásico urbano atemporal; Blanco Negro en 36–44 y otros tonos en 36–39.",
         specs: "Corte bajo, plantilla acolchada y suela de goma.",
         materials: "Cuero sintético, forro textil y suela de caucho."
       },
@@ -1107,6 +1280,23 @@
         materials: "Sintético y textil, suela de caucho."
       },
       {
+        id: 44,
+        brand: "Puma",
+        category: "urbano",
+        promo: false,
+        name: "Puma Club Nueva Era 2",
+        price: 159900,
+        sizes: SIZES_40_44,
+        variants: [
+          { label: "Blanco Negro", swatch: "linear-gradient(90deg, #f5f5f7 50%, #0d0d10 50%)", image: "pumaclubnuevaera2blanconegro40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Blanco Verde", swatch: "linear-gradient(90deg, #f5f5f7 50%, #16a34a 50%)", image: "pumaclubnuevaera2blancoverde40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "pumaclubnuevaera2negroblanco40al44.jpeg", sizes: SIZES_40_44 }
+        ],
+        description: "Modelo urbano con tres combinaciones disponibles.",
+        specs: "Corte bajo, plantilla cómoda y suela resistente.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
         id: 15,
         brand: "Reebok",
         category: "deportivo",
@@ -1118,6 +1308,92 @@
         description: "Diseño limpio en blanco con comodidad para todo el día.",
         specs: "Corte bajo, plantilla acolchada y suela duradera.",
         materials: "Capellada sintética, forro textil y suela de goma."
+      },
+      {
+        id: 45,
+        brand: "Skechers",
+        category: "deportivo",
+        promo: false,
+        name: "Skechers Go Walk",
+        price: 159900,
+        sizes: SIZES_36_39,
+        variants: [
+          { label: "Azul Blanco", swatch: "linear-gradient(90deg, #2563eb 50%, #f5f5f7 50%)", image: "skechersgowalkazulblanco36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Azul Rosado", swatch: "linear-gradient(90deg, #2563eb 50%, #f472b6 50%)", image: "skechersgowalkazulrosado36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Gris Blanco", swatch: "linear-gradient(90deg, #6b7280 50%, #f5f5f7 50%)", image: "skechersgowalkgrisblanco36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Ligereza y comodidad para caminata diaria en tres tonos.",
+        specs: "Plantilla suave, malla respirable y suela flexible.",
+        materials: "Textil, sintético y suela ligera."
+      },
+      {
+        id: 46,
+        brand: "Skechers",
+        category: "deportivo",
+        promo: false,
+        name: "Skechers Max Cushioning",
+        price: 159900,
+        sizes: SIZES_36_39,
+        variants: [
+          { label: "Azul Blanco", swatch: "linear-gradient(90deg, #2563eb 50%, #f5f5f7 50%)", image: "skechersmaxcushioningazulblanco36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Fucsia Azul", swatch: "linear-gradient(90deg, #db2777 50%, #2563eb 50%)", image: "skechersmaxcushioningfucsiaazul36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Gris Blanco", swatch: "linear-gradient(90deg, #6b7280 50%, #f5f5f7 50%)", image: "skechersmaxcushioninggrisblanco36al39.jpeg", sizes: SIZES_36_39 }
+        ],
+        description: "Amortiguación alta para uso prolongado en tres combinaciones.",
+        specs: "Entresuela acolchada, ajuste cómodo y suela estable.",
+        materials: "Textil, sintético y suela de goma."
+      },
+      {
+        id: 47,
+        brand: "Skechers",
+        category: "deportivo",
+        promo: false,
+        name: "Skechers Max Elite 2 Negro Morado",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "skechersmaxelite2negromorado36al39.jpeg",
+        description: "Modelo deportivo en negro y morado con confort diario.",
+        specs: "Amortiguación suave, malla respirable y suela firme.",
+        materials: "Textil, sintético y suela de goma."
+      },
+      {
+        id: 48,
+        brand: "Skechers",
+        category: "deportivo",
+        promo: false,
+        name: "Skechers Max Run Lila Blanco",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "skechersmaxrunlilablanco36al39.jpeg",
+        description: "Silueta running en lila y blanco muy ligera.",
+        specs: "Entresuela cómoda, malla fresca y suela de tracción.",
+        materials: "Textil, sintético y suela de goma."
+      },
+      {
+        id: 49,
+        brand: "Skechers",
+        category: "deportivo",
+        promo: false,
+        name: "Skechers Slip Azul Fucsia",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "skechersslipazulfucsia36al39.jpeg",
+        description: "Estilo práctico en azul y fucsia para uso diario.",
+        specs: "Calce rápido, plantilla acolchada y suela flexible.",
+        materials: "Textil, sintético y suela de goma."
+      },
+      {
+        id: 50,
+        brand: "Nike",
+        category: "urbano",
+        promo: false,
+        name: "Nike Air Force Negro",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "nikeairforcenegro40al44.jpeg",
+        description: "Clásico urbano en tono negro para uso cotidiano.",
+        specs: "Confección de corte bajo, plantilla cómoda y suela firme.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
       },
       {
         id: 16,
@@ -1186,10 +1462,23 @@
         name: "Nike Initiator Blanco Plateado",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "nikeiniatorblancoplateado36al44.jpeg",
+        image: "nikeinitiatorblancoplateado36al44.jpeg",
         description: "Estilo running limpio en blanco y plateado para diario.",
         specs: "Malla transpirable, amortiguación cómoda y suela firme.",
         materials: "Textil, refuerzos sintéticos y suela de goma."
+      },
+      {
+        id: 51,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike M2K Tekno Blanco Gris",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "nikem2kteknoblancogris36al39.jpeg",
+        description: "Silueta deportiva en blanco y gris con volumen moderno.",
+        specs: "Estructura acolchada, plantilla cómoda y suela resistente.",
+        materials: "Sintético, textil y suela de caucho."
       },
       {
         id: 20,
