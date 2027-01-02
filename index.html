@@ -698,6 +698,8 @@
         <button type="button" class="filter-btn" onclick="setBrandFilter('Jordan', this)">Jordan</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Adidas', this)">Adidas</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('New Balance', this)">New Balance</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('On', this)">On</button>
+        <button type="button" class="filter-btn" onclick="setBrandFilter('Amiri', this)">Amiri</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Lacoste', this)">Lacoste</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Louis Vuitton', this)">Louis Vuitton</button>
         <button type="button" class="filter-btn" onclick="setBrandFilter('Off-White', this)">Off-White</button>
@@ -760,6 +762,8 @@
           <li><a href="#catalogo-section" onclick="jumpToBrand('Jordan')">Jordan</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Adidas')">Adidas</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('New Balance')">New Balance</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('On')">On</a></li>
+          <li><a href="#catalogo-section" onclick="jumpToBrand('Amiri')">Amiri</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Lacoste')">Lacoste</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Louis Vuitton')">Louis Vuitton</a></li>
           <li><a href="#catalogo-section" onclick="jumpToBrand('Off-White')">Off-White</a></li>
@@ -845,10 +849,10 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          { label: "Negro", swatch: "#0d0d10", image: "jordanretro4negro36al44.jpeg" },
-          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "jordanretro4negroblanco36al44.jpeg" },
-          { label: "Negro Rojo", swatch: "linear-gradient(90deg, #0d0d10 50%, #dc2626 50%)", image: "jordanretro4negrorojo36al44.jpeg" },
-          { label: "Blanco Azul", swatch: "linear-gradient(90deg, #f5f5f7 50%, #2563eb 50%)", image: "jordanretro4blancoazul36al44.jpeg" }
+          { label: "Negro", swatch: "#0d0d10", image: "jordanretro4negro36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "jordanretro4negroblanco36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Negro Rojo", swatch: "linear-gradient(90deg, #0d0d10 50%, #dc2626 50%)", image: "jordanretro4negrorojo36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Blanco Azul", swatch: "linear-gradient(90deg, #f5f5f7 50%, #2563eb 50%)", image: "jordanretro4blancoazul36al44.jpeg", sizes: SIZES_36_44 }
         ],
         description: "Diseño icónico Retro 4 con selector de color en la misma tarjeta.",
         specs: "Estructura firme, paneles laterales y suela de alta tracción.",
@@ -859,14 +863,24 @@
         brand: "Jordan",
         category: "clasico",
         promo: false,
-        name: "Jordan Retro 3",
+        name: "Jordan Retro 3 Blanco Gris",
         price: 159900,
         sizes: SIZES_36_44,
-        variants: [
-          { label: "Blanco Gris", swatch: "linear-gradient(90deg, #f5f5f7 50%, #6b7280 50%)", image: "jordanretro3blancogris36al44.jpeg" },
-          { label: "Negro", swatch: "#0d0d10", image: "jordanretro3negro36al44.jpeg" }
-        ],
-        description: "Silueta Retro 3 con dos combinaciones para uso diario.",
+        image: "jordanretro3blancogris36al44.jpeg",
+        description: "Silueta Retro 3 clásica en blanco y gris para uso diario.",
+        specs: "Estructura firme, plantilla acolchada y suela de tracción.",
+        materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 27,
+        brand: "Jordan",
+        category: "clasico",
+        promo: false,
+        name: "Jordan Retro 3 Travis Negro",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "jordanretro3travisnegro36al44.jpeg",
+        description: "Edición Retro 3 Travis en tono negro con presencia marcada.",
         specs: "Estructura firme, plantilla acolchada y suela de tracción.",
         materials: "Capellada sintética, forro textil y suela de caucho."
       },
@@ -918,14 +932,53 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          { label: "Café Taupe", swatch: "#7c6556", image: "newbalance9060cafetaupe36al44.jpeg" },
-          { label: "Crema Gris", swatch: "linear-gradient(90deg, #dfd7cb 50%, #9ca3af 50%)", image: "newbalance9060cremagris36al44.jpeg" },
-          { label: "Gris Blanco", swatch: "linear-gradient(90deg, #6b7280 50%, #f3f4f6 50%)", image: "newbalance9060grisblanco36al44.jpeg" },
-          { label: "Negro Gris", swatch: "linear-gradient(90deg, #111827 50%, #6b7280 50%)", image: "newbalance9060negrogris36al44.jpeg" }
+          { label: "Café Taupe", swatch: "#7c6556", image: "newbalance9060cafetaupe36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Crema Gris", swatch: "linear-gradient(90deg, #dfd7cb 50%, #9ca3af 50%)", image: "newbalance9060cremagris36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Gris Blanco", swatch: "linear-gradient(90deg, #6b7280 50%, #f3f4f6 50%)", image: "newbalance9060grisblanco36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Negro Gris", swatch: "linear-gradient(90deg, #111827 50%, #6b7280 50%)", image: "newbalance9060negrogris36al44.jpeg", sizes: SIZES_36_44 }
         ],
         description: "Silueta 9060 con amortiguación envolvente y varios tonos disponibles.",
         specs: "Entresuela acolchada, malla respirable y suela con agarre.",
         materials: "Textil, gamuza sintética y suela de goma."
+      },
+      {
+        id: 28,
+        brand: "On",
+        category: "deportivo",
+        promo: false,
+        name: "On Cloudrunner 2 Gris Negro",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "oncloudrunner2grisnegro36al44.jpeg",
+        description: "Zapatilla deportiva ligera en gris y negro para caminata y diario.",
+        specs: "Malla respirable, amortiguación suave y suela de tracción.",
+        materials: "Textil técnico, refuerzos sintéticos y suela de goma."
+      },
+      {
+        id: 29,
+        brand: "On",
+        category: "deportivo",
+        promo: false,
+        name: "On Cloudultra 3 Gris Blanco",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "oncloudultra3grisblanco36al44.jpeg",
+        description: "Modelo deportivo en gris y blanco con confort prolongado.",
+        specs: "Estructura envolvente, plantilla cómoda y suela firme.",
+        materials: "Textil técnico, refuerzos sintéticos y suela de goma."
+      },
+      {
+        id: 30,
+        brand: "Amiri",
+        category: "urbano",
+        promo: false,
+        name: "Amiri Runner Verde Blanco",
+        price: 159900,
+        sizes: SIZES_40_44,
+        image: "amirimarunnerverdeblanco40al44.jpeg",
+        description: "Estilo urbano en verde y blanco con suela marcada.",
+        specs: "Paneles contrastados, interior acolchado y suela resistente.",
+        materials: "Sintético, textil y suela de caucho."
       },
       {
         id: 7,
@@ -936,8 +989,8 @@
         price: 159900,
         sizes: SIZES_40_44,
         variants: [
-          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "lacosteeliteactivenegroblanco40al44.jpeg" },
-          { label: "Blanco Gris", swatch: "linear-gradient(90deg, #f5f5f7 50%, #9ca3af 50%)", image: "lacosteeliteactiveblancogris40al44.jpeg" }
+          { label: "Negro Blanco", swatch: "linear-gradient(90deg, #0d0d10 50%, #f5f5f7 50%)", image: "lacosteeliteactivenegroblanco40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Blanco Gris", swatch: "linear-gradient(90deg, #f5f5f7 50%, #9ca3af 50%)", image: "lacosteeliteactiveblancogris40al44.jpeg", sizes: SIZES_40_44 }
         ],
         description: "Modelo urbano elegante con comodidad para uso diario.",
         specs: "Corte bajo, plantilla suave y suela resistente.",
@@ -952,8 +1005,8 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          { label: "Blanco Brillante", swatch: "#f5f5f7", image: "louisvuittonlvtrainermaxinblancobrillante36al44.jpeg" },
-          { label: "Negro Brillante", swatch: "#0d0d10", image: "louisvuittonlvtrainermaxinegrobrillante36al44.jpeg" }
+          { label: "Blanco Brillante", swatch: "#f5f5f7", image: "louisvuittonlvtrainermaxinblancobrillante36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Negro Brillante", swatch: "#0d0d10", image: "louisvuittonlvtrainermaxinegrobrillante36al44.jpeg", sizes: SIZES_36_44 }
         ],
         description: "Estilo urbano robusto con selector de color en la misma tarjeta.",
         specs: "Estructura acolchada, costuras marcadas y suela resistente.",
@@ -968,12 +1021,25 @@
         price: 159900,
         sizes: SIZES_36_39,
         variants: [
-          { label: "Plateado Azul", swatch: "linear-gradient(90deg, #cbd5e1 50%, #1e3a8a 50%)", image: "adidassl72ogplateadoazul36al39.jpeg" },
-          { label: "Rojo Blanco", swatch: "linear-gradient(90deg, #dc2626 50%, #f5f5f7 50%)", image: "adidassl72ogrojoblanco36al39.jpeg" }
+          { label: "Plateado Azul", swatch: "linear-gradient(90deg, #cbd5e1 50%, #1e3a8a 50%)", image: "adidassl72ogplateadoazul36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Rojo Blanco", swatch: "linear-gradient(90deg, #dc2626 50%, #f5f5f7 50%)", image: "adidassl72ogrojoblanco36al39.jpeg", sizes: SIZES_36_39 }
         ],
         description: "Clásico retro ligero con dos combinaciones disponibles.",
         specs: "Perfil bajo, plantilla cómoda y suela de tracción.",
         materials: "Textil y sintético, suela de caucho."
+      },
+      {
+        id: 31,
+        brand: "Adidas",
+        category: "urbano",
+        promo: false,
+        name: "Adidas Samba Blanco Gris",
+        price: 159900,
+        sizes: SIZES_36_39,
+        image: "adidassambablancogris36al39.jpeg",
+        description: "Clásico urbano de corte bajo en blanco y gris.",
+        specs: "Estructura ligera, plantilla cómoda y suela de goma.",
+        materials: "Capellada sintética y suela de caucho."
       },
       {
         id: 10,
@@ -1074,8 +1140,12 @@
         name: "Nike Air Max 95",
         price: 159900,
         sizes: SIZES_40_44,
-        image: "nikeairmax95marrongris40al44.jpeg",
-        description: "Silueta deportiva en marrón y gris con gran presencia.",
+        variants: [
+          { label: "Marrón Gris", swatch: "linear-gradient(90deg, #78350f 50%, #6b7280 50%)", image: "nikeairmax95marrongris40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Blanco Naranja", swatch: "linear-gradient(90deg, #f5f5f7 50%, #ea580c 50%)", image: "nikeairmax95blanconaranja40al44.jpeg", sizes: SIZES_40_44 },
+          { label: "Lux Supreme Azul", swatch: "#1d4ed8", image: "nikeairmax95luxsupremeazul40al44.jpeg", sizes: SIZES_40_44 }
+        ],
+        description: "Silueta deportiva con gran presencia y tonos disponibles.",
         specs: "Paneles en capas, plantilla acolchada y suela resistente.",
         materials: "Textil y sintético, suela de caucho."
       },
@@ -1101,12 +1171,25 @@
         price: 159900,
         sizes: SIZES_36_39,
         variants: [
-          { label: "Celeste Blanco", swatch: "linear-gradient(90deg, #7dd3fc 50%, #f5f5f7 50%)", image: "nikedunklowcelesteblanco36al39.jpeg" },
-          { label: "Marrón Blanco", swatch: "linear-gradient(90deg, #78350f 50%, #f5f5f7 50%)", image: "nikedunklowmarronblanco36al39.jpeg" }
+          { label: "Celeste Blanco", swatch: "linear-gradient(90deg, #7dd3fc 50%, #f5f5f7 50%)", image: "nikedunklowcelesteblanco36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Marrón Blanco", swatch: "linear-gradient(90deg, #78350f 50%, #f5f5f7 50%)", image: "nikedunklowmarronblanco36al39.jpeg", sizes: SIZES_36_39 }
         ],
         description: "Zapatilla urbana de corte bajo con dos tonos disponibles.",
         specs: "Costuras reforzadas, plantilla acolchada y suela firme.",
         materials: "Capellada sintética, forro textil y suela de caucho."
+      },
+      {
+        id: 32,
+        brand: "Nike",
+        category: "deportivo",
+        promo: false,
+        name: "Nike Initiator Blanco Plateado",
+        price: 159900,
+        sizes: SIZES_36_44,
+        image: "nikeinitiatorblancoplateado36al44.jpeg",
+        description: "Estilo running limpio en blanco y plateado para diario.",
+        specs: "Malla transpirable, amortiguación cómoda y suela firme.",
+        materials: "Textil, refuerzos sintéticos y suela de goma."
       },
       {
         id: 20,
@@ -1156,10 +1239,10 @@
         price: 159900,
         sizes: SIZES_36_44,
         variants: [
-          { label: "Blanco Rosa", swatch: "linear-gradient(90deg, #f5f5f7 50%, #f9a8d4 50%)", image: "nikesbdunklowblancorosa36al39.jpeg" },
-          { label: "Osito Blanco Café", swatch: "linear-gradient(90deg, #f5f5f7 50%, #92400e 50%)", image: "nikesbdunkositoblancocafe36al44.jpeg" }
+          { label: "Blanco Rosa", swatch: "linear-gradient(90deg, #f5f5f7 50%, #f9a8d4 50%)", image: "nikesbdunklowblancorosa36al39.jpeg", sizes: SIZES_36_39 },
+          { label: "Osito Blanco Café", swatch: "linear-gradient(90deg, #f5f5f7 50%, #92400e 50%)", image: "nikesbdunkositoblancocafe36al44.jpeg", sizes: SIZES_36_44 }
         ],
-        description: "Ediciones SB Dunk Low con selector de color en la misma tarjeta.",
+        description: "Blanco Rosa disponible en 36–39; Osito Blanco Café disponible en 36–44.",
         specs: "Corte bajo, acolchado extra y suela de tracción.",
         materials: "Capellada sintética y textil, suela de goma."
       },
@@ -1181,11 +1264,15 @@
         brand: "Nike",
         category: "deportivo",
         promo: false,
-        name: "Nike TN Negro Gris",
+        name: "Nike TN",
         price: 159900,
         sizes: SIZES_36_44,
-        image: "niketnnegrogris36al44.jpeg",
-        description: "Diseño deportivo en negro y gris con presencia marcada.",
+        variants: [
+          { label: "Negro Gris", swatch: "linear-gradient(90deg, #0d0d10 50%, #6b7280 50%)", image: "niketnnegrogris36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Blanco Negro", swatch: "linear-gradient(90deg, #f5f5f7 50%, #0d0d10 50%)", image: "niketnblanconegro36al44.jpeg", sizes: SIZES_36_44 },
+          { label: "Azul Cobrizo", swatch: "linear-gradient(90deg, #1d4ed8 50%, #b45309 50%)", image: "niketnazulcobrizo40al44.jpeg", sizes: SIZES_40_44 }
+        ],
+        description: "Diseño deportivo con presencia marcada; Azul Cobrizo en 40–44.",
         specs: "Estructura envolvente, plantilla cómoda y suela resistente.",
         materials: "Textil y sintético, forro suave y suela de caucho."
       },
@@ -1224,17 +1311,34 @@
       return null;
     }
 
+    function getAvailableSizesForProduct(product, variant = null) {
+      const activeVar = variant || getActiveVariant(product);
+      if (activeVar && Array.isArray(activeVar.sizes) && activeVar.sizes.length > 0) {
+        return activeVar.sizes;
+      }
+      return product.sizes || [];
+    }
+
+    function productMatchesSizeFilter(product, sizeFilter) {
+      if (sizeFilter === "Todas") return true;
+      if (Array.isArray(product.variants) && product.variants.length > 0) {
+        return product.variants.some(v => (v.sizes || product.sizes || []).includes(sizeFilter));
+      }
+      return (product.sizes || []).includes(sizeFilter);
+    }
+
     function getProductPhoto(product) {
       const variant = getActiveVariant(product);
       if (variant) return variant.image || "";
       return product.image || "";
     }
 
-    function getDefaultSizeForProduct(product) {
-      if (selectedSizeFilter !== "Todas" && product.sizes.includes(selectedSizeFilter)) {
+    function getDefaultSizeForProduct(product, variant = null) {
+      const sizes = getAvailableSizesForProduct(product, variant);
+      if (selectedSizeFilter !== "Todas" && sizes.includes(selectedSizeFilter)) {
         return selectedSizeFilter;
       }
-      return product.sizes[0] || "";
+      return sizes[0] || "";
     }
 
     function syncCategoryCardsUI() {
@@ -1292,7 +1396,16 @@
       selectedSizeFilter = size;
       if (size !== "Todas") {
         PRODUCTS.forEach(p => {
-          if (p.sizes.includes(size)) selectedSizes[p.id] = size;
+          if (Array.isArray(p.variants) && p.variants.length > 0) {
+            const currentVar = getActiveVariant(p);
+            const currentSizes = getAvailableSizesForProduct(p, currentVar);
+            if (!currentSizes.includes(size)) {
+              const matchingIdx = p.variants.findIndex(v => (v.sizes || p.sizes || []).includes(size));
+              if (matchingIdx !== -1) selectedVariants[p.id] = matchingIdx;
+            }
+          }
+          const sizes = getAvailableSizesForProduct(p);
+          if (sizes.includes(size)) selectedSizes[p.id] = size;
         });
       }
       renderCatalog();
@@ -1305,6 +1418,14 @@
 
     function selectVariant(productId, variantIdx) {
       selectedVariants[productId] = variantIdx;
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (product) {
+        const variant = product.variants?.[variantIdx];
+        const sizes = getAvailableSizesForProduct(product, variant);
+        if (!sizes.includes(selectedSizes[productId])) {
+          selectedSizes[productId] = sizes[0] || "";
+        }
+      }
       renderCatalog();
     }
 
@@ -1336,7 +1457,7 @@
           selectedBrand === "Todas" ||
           (selectedBrand === "PROMOCIONES" && Boolean(p.promo)) ||
           p.brand.toLowerCase() === selectedBrand.toLowerCase();
-        const matchesSize = selectedSizeFilter === "Todas" || p.sizes.includes(selectedSizeFilter);
+        const matchesSize = productMatchesSizeFilter(p, selectedSizeFilter);
         return matchesCategory && matchesBrand && matchesSize;
       });
 
@@ -1353,10 +1474,11 @@
       }
 
       catalog.innerHTML = filtered.map(product => {
-        const currentSize = selectedSizes[product.id] && product.sizes.includes(selectedSizes[product.id])
-          ? selectedSizes[product.id]
-          : getDefaultSizeForProduct(product);
         const variant = getActiveVariant(product);
+        const availableSizes = getAvailableSizesForProduct(product, variant);
+        const currentSize = selectedSizes[product.id] && availableSizes.includes(selectedSizes[product.id])
+          ? selectedSizes[product.id]
+          : getDefaultSizeForProduct(product, variant);
         const activeIdx = selectedVariants[product.id] ?? 0;
         const photo = getProductPhoto(product);
         const imageHTML = photo
@@ -1380,7 +1502,7 @@
             </div>`
           : "";
 
-        const sizesHTML = product.sizes.map(size => `
+        const sizesHTML = availableSizes.map(size => `
           <button type="button" class="size-chip ${currentSize === size ? "selected" : ""}" onclick="selectSize(${product.id}, '${size}')">${size}</button>
         `).join("");
 
@@ -1409,10 +1531,11 @@
       const product = PRODUCTS.find(p => p.id === productId);
       if (!product) return;
       touchZoomActive = false;
-      const currentSize = selectedSizes[product.id] && product.sizes.includes(selectedSizes[product.id])
-        ? selectedSizes[product.id]
-        : getDefaultSizeForProduct(product);
       const variant = getActiveVariant(product);
+      const availableSizes = getAvailableSizesForProduct(product, variant);
+      const currentSize = selectedSizes[product.id] && availableSizes.includes(selectedSizes[product.id])
+        ? selectedSizes[product.id]
+        : getDefaultSizeForProduct(product, variant);
       const activeIdx = selectedVariants[product.id] ?? 0;
       const photo = getProductPhoto(product);
 
@@ -1435,7 +1558,7 @@
           </div>`
         : "";
 
-      const sizesHTML = product.sizes.map(size => `
+      const sizesHTML = availableSizes.map(size => `
         <button type="button" class="size-chip ${currentSize === size ? "selected" : ""}" onclick="selectSize(${product.id}, '${size}'); openDetailModal(${product.id});">${size}</button>
       `).join("");
 
@@ -1498,10 +1621,11 @@
     function addToCart(productId) {
       const product = PRODUCTS.find(p => p.id === productId);
       if (!product) return;
-      const size = selectedSizes[productId] && product.sizes.includes(selectedSizes[productId])
-        ? selectedSizes[productId]
-        : getDefaultSizeForProduct(product);
       const variant = getActiveVariant(product);
+      const availableSizes = getAvailableSizesForProduct(product, variant);
+      const size = selectedSizes[productId] && availableSizes.includes(selectedSizes[productId])
+        ? selectedSizes[productId]
+        : getDefaultSizeForProduct(product, variant);
       cart.push({
         id: product.id,
         name: product.name,
